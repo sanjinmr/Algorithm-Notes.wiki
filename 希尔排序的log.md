@@ -1,9 +1,9 @@
 Connected to the target VM, address: '127.0.0.1:56157', transport: 'socket'
 
-<=========>
-Disconnected from the target VM, address: '127.0.0.1:56157', transport: 'socket'
-第0次增量： 4
-第0次排序，增量： 4
+<=========>  <br>
+Disconnected from the target VM, address: '127.0.0.1:56157', transport: 'socket' <br>
+第0次增量： 4 <br>
+第0次排序，增量： 4 <br>
  ,gap: 4
  ,j: 4 ,k: 0 ,k1: -4
 第1次排序，增量： 4
